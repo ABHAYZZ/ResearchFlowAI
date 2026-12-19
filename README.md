@@ -76,8 +76,8 @@ flowchart TD
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blog-writing-agent.git
-cd blog-writing-agent
+git clone https://github.com/ABHAYZZ/ResearchFlowAI.git
+cd ResearchFlowAI
 
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
